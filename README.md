@@ -7,6 +7,8 @@ This repository is intended to store links, notes, tools, references, and small 
 ## Structure
 
 - `docs/hermes-ai-agents.md` — Hermes, agents, LLM tooling
+- `docs/hermes-deployment.md` — Hermes deployment, config, Linux server practice
+- `docs/github-workflow.md` — Git / GitHub workflow for real projects
 - `docs/development-tools.md` — developer tools, workflows, repos
 - `docs/study-resources.md` — courses, books, notes, study material
 - `docs/infrastructure-linux.md` — Linux, servers, DevOps, deployment
